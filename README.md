@@ -1,4 +1,4 @@
-[![Build Status](https://github.com/salilab/evaluation/workflows/build/badge.svg?branch=main)](https://github.com/salilab/evaluation/actions?query=workflow%3Abuild)
+[![Build Status](https://github.com/salilab/evaluation/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/salilab/evaluation/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/salilab/evaluation/branch/main/graph/badge.svg)](https://codecov.io/gh/salilab/evaluation)
 
 This is the source code for [ModEval](https://salilab.org/evaluation/), a web
